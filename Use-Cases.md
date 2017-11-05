@@ -1,7 +1,7 @@
 # Slucajevi upotrebe:
 
 ### Korisnik I recepcionar
-- Online registracija korisnika
+- ~~Online registracija korisnika~~ Uradjeno
 - Uzivo registracija korisnika
 - Online zakazivanje treninga
 - Uzivo zakazivanje treninga
