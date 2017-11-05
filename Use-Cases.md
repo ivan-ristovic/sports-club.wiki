@@ -4,7 +4,7 @@
 - Online registracija korisnika
 - ~~Uzivo registracija korisnika~~ **Uradjeno**
 - ~~Online zakazivanje treninga~~ **Uradjeno**
-- Uzivo zakazivanje treninga
+- ~~Uzivo zakazivanje treninga~~ **Uradjeno**
 - Online otkazivanje treninga
 - Uzivo otkazivanje treninga
 - Online placanje usluga centra
