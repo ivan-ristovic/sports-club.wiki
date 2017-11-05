@@ -1,9 +1,9 @@
 # Slucajevi upotrebe:
 
 ### Korisnik i recepcionar
-- ~~Online registracija korisnika~~ Uradjeno
-- ~~Uzivo registracija korisnika~~ Uradjeno
-- Online zakazivanje treninga
+- Online registracija korisnika
+- ~~Uzivo registracija korisnika~~ **Uradjeno**
+- ~~Online zakazivanje treninga~~ **Uradjeno**
 - Uzivo zakazivanje treninga
 - Online otkazivanje treninga
 - Uzivo otkazivanje treninga
