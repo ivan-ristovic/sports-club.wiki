@@ -2,7 +2,7 @@
 
 ### Korisnik i recepcionar
 - ~~Online registracija korisnika~~ Uradjeno
-- Uzivo registracija korisnika
+- ~~Uzivo registracija korisnika~~ Uradjeno
 - Online zakazivanje treninga
 - Uzivo zakazivanje treninga
 - Online otkazivanje treninga
