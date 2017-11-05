@@ -1,6 +1,6 @@
 # Slucajevi upotrebe:
 
-### Korisnik I recepcionar
+### Korisnik i recepcionar
 - ~~Online registracija korisnika~~ Uradjeno
 - Uzivo registracija korisnika
 - Online zakazivanje treninga
