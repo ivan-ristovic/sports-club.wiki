@@ -20,3 +20,7 @@
 - Registracija trenera
 - Brisanje naloga
 - Ubacivanje nove sportske aktivnosti
+
+
+### Dijagram
+![korisnik-recepcionar](https://github.com/ivan-ristovic/sportski-klub/blob/master/usecases/diagram-korisnik-recepcionar.png)
