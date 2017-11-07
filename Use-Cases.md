@@ -2,13 +2,13 @@
 
 ### Korisnik i recepcionar
 - Online registracija korisnika
-- ~~Uzivo registracija korisnika~~ **Uradjeno**
-- ~~Online zakazivanje treninga~~ **Uradjeno**
-- ~~Uzivo zakazivanje treninga~~ **Uradjeno**
-- ~~Online otkazivanje treninga~~ **Uradjeno**
-- ~~Uzivo otkazivanje treninga~~ **Uradjeno**
+- ~~Uzivo registracija korisnika~~ :white_check_mark:
+- ~~Online zakazivanje treninga~~ :white_check_mark:
+- ~~Uzivo zakazivanje treninga~~ :white_check_mark:
+- ~~Online otkazivanje treninga~~ :white_check_mark:
+- ~~Uzivo otkazivanje treninga~~ :white_check_mark:
 - Online placanje usluga centra
-- Uzivo placanje
+- ~~Uzivo placanje~~ :white_check_mark:
 
 ### Trener
 - Rezervacija termina
