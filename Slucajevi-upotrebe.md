@@ -7,7 +7,7 @@
 - ~~Uzivo zakazivanje treninga~~ :white_check_mark:
 - ~~Online otkazivanje treninga~~ :white_check_mark:
 - ~~Uzivo otkazivanje treninga~~ :white_check_mark:
-- Online placanje usluga centra
+- ~~Online placanje usluga centra~~ :white_check_mark:
 - ~~Uzivo placanje~~ :white_check_mark:
 
 ### Trener
