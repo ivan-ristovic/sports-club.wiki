@@ -24,4 +24,5 @@
 
 ### Dijagram
 ![korisnik-recepcionar](https://github.com/ivan-ristovic/sportski-klub/blob/master/usecases/diagram-korisnik-recepcionar.png)
+
 online korisnik
