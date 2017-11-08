@@ -13,13 +13,13 @@
 ### Trener
 - Rezervacija termina
 - Otkazivanje termina
-- Azuriranje termina
+- ~~Azuriranje termina~~ :white_check_mark:
 - Izmena licnog dela web-sajta
 
 ### Sistemski administrator
-- Registracija trenera
+- ~~Registracija trenera~~ :white_check_mark:
 - Brisanje naloga
-- Ubacivanje nove sportske aktivnosti
+- ~~Ubacivanje nove sportske aktivnosti~~ :white_check_mark:
 
 
 ### Dijagram
