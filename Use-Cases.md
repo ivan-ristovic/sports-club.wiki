@@ -1,7 +1,7 @@
 # Slucajevi upotrebe:
 
 ### Korisnik i recepcionar
-- Online registracija korisnika
+- ~~Online registracija korisnika~~ :white_check_mark:
 - ~~Uzivo registracija korisnika~~ :white_check_mark:
 - ~~Online zakazivanje treninga~~ :white_check_mark:
 - ~~Uzivo zakazivanje treninga~~ :white_check_mark:
