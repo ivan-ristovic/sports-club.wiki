@@ -11,7 +11,7 @@
 - ~~Uzivo placanje~~ :white_check_mark:
 
 ### Trener
-- Rezervacija termina
+- ~~Rezervacija termina~~ :white_check_mark:
 - Otkazivanje termina
 - ~~Azuriranje termina~~ :white_check_mark:
 - Izmena licnog dela web-sajta
