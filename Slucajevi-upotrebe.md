@@ -4,9 +4,10 @@
 - ~~Online registracija korisnika~~ :white_check_mark:
 - ~~Online zakazivanje treninga~~ :white_check_mark:
 - ~~Online otkazivanje treninga~~ :white_check_mark:
-- ~~Online placanje treninga~~ :white_check_mark:
-- Online zakazivanje sportskog pregleda
-- Online placanje sportskog pregleda
+- ~~Online placanje usluga~~ :white_check_mark:
+- ~~Online zakazivanje sportskog pregleda~~ :white_check_mark:
+- Online otkazivanje sportskog pregleda
+
 - Planiranje kalendara aktivnosti
 - Anketa - predlaganje novih sportskih aktivnosti
 
@@ -15,8 +16,8 @@
 - ~~Uzivo zakazivanje treninga~~ :white_check_mark:
 - ~~Uzivo otkazivanje treninga~~ :white_check_mark:
 - ~~Uzivo placanje~~ :white_check_mark:
-- Uzivo zakazivanje sportskog pregleda
-- Uzivo placanje sportskog pregleda
+- ~~Uzivo zakazivanje sportskog pregleda~~ :white_check_mark:
+- Uzivo otkazivanje sportskog pregleda
 
 ### Recepcionar
 - Evidentiranje dolazaka korisnika na trening
@@ -25,6 +26,8 @@
 ### Nutricionista
 - Online zakazivanje sastanka sa nutricionistom
 - Uzivo zakazivanje sastanka sa nutricionistom
+- Online otkazivanje sastanka sa nutricionistom
+- Uzivo otkazivanje sastanka sa nutricionistom
 
 ### Trener
 - ~~Rezervacija termina~~ :white_check_mark:
@@ -36,6 +39,8 @@
 
 ### Sistemski administrator
 - ~~Registracija trenera~~ :white_check_mark:
+- Registracija lekara
+- Registracija nutricioniste
 - Brisanje naloga
 - ~~Ubacivanje nove sportske aktivnosti~~ :white_check_mark:
 - Brisanje sportske aktivnosti
