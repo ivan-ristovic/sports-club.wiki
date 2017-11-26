@@ -45,8 +45,8 @@
 - ~~Postavljanje informacija na sajt~~ :white_check_mark:
 
 ### Uprava
-- Obrada zahteva za novu opremu
-- Obrada zahteva za nove sportske aktivnosti
+- ~~Obrada zahteva za novu opremu~~ :white_check_mark:
+- ~~Obrada zahteva za nove sportske aktivnosti~~ :white_check_mark:
 
 ### Dijagram
 ![korisnik-recepcionar](https://github.com/ivan-ristovic/sportski-klub/blob/master/usecases/diagram-korisnik-recepcionar.png)
