@@ -17,7 +17,7 @@
 - ~~Uzivo otkazivanje treninga~~ :white_check_mark:
 - ~~Uzivo placanje~~ :white_check_mark:
 - ~~Uzivo zakazivanje sportskog pregleda~~ :white_check_mark:
-- Uzivo otkazivanje sportskog pregleda
+- ~~Uzivo otkazivanje sportskog pregleda~~ :white_check_mark:
 
 ### Recepcionar
 - Evidentiranje dolazaka korisnika na trening
