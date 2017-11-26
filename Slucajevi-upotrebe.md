@@ -38,13 +38,11 @@
 - ~~Pravljenje zahteva za novu operemu~~ :white_check_mark:
 
 ### Sistemski administrator
-- ~~Registracija trenera~~ :white_check_mark:
-- Registracija lekara
-- Registracija nutricioniste
-- Brisanje naloga
-- ~~Ubacivanje nove sportske aktivnosti~~ :white_check_mark:
-- Brisanje sportske aktivnosti
-- Postavljanje informacija na sajt
+- ~~Dodavanje novog zaposlenog~~ :white_check_mark:
+- ~~Brisanje naloga~~ :white_check_mark:
+- ~~Ubacivanje novog sportskog programa~~ :white_check_mark:
+- ~~Brisanje sportskog programa~~ :white_check_mark:
+- ~~Postavljanje informacija na sajt~~ :white_check_mark:
 
 ### Uprava
 - Obrada zahteva za novu opremu
