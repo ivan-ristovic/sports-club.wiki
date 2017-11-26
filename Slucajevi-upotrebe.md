@@ -31,9 +31,9 @@
 
 ### Trener
 - ~~Rezervacija termina~~ :white_check_mark:
-- Otkazivanje termina
+- ~~Otkazivanje termina~~ :white_check_mark:
 - ~~Azuriranje termina~~ :white_check_mark:
-- Izmena licnog dela web-sajta
+- ~~Izmena licnog dela web-sajta~~ :white_check_mark:
 - Postavljanje informacija na grupu za grupni sport
 - Pravljenje zahteva za novu operemu
 
