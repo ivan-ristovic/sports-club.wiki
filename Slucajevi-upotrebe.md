@@ -34,8 +34,8 @@
 - ~~Otkazivanje termina~~ :white_check_mark:
 - ~~Azuriranje termina~~ :white_check_mark:
 - ~~Izmena licnog dela web-sajta~~ :white_check_mark:
-- Postavljanje informacija na grupu za grupni sport
-- Pravljenje zahteva za novu operemu
+- ~~Postavljanje informacija na grupu za grupni sport~~ :white_check_mark:
+- ~~Pravljenje zahteva za novu operemu~~ :white_check_mark:
 
 ### Sistemski administrator
 - ~~Registracija trenera~~ :white_check_mark:
